@@ -26,6 +26,17 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built to bring the ne
 [![GitHub pull requests by-label](https://img.shields.io/github/issues-pr-raw/base-org/brand-kit)](https://github.com/base-org/brand-kit/pulls)
 [![GitHub Issues](https://img.shields.io/github/issues-raw/base-org/brand-kit.svg)](https://github.com/base-org/brand-kit/issues)
 
+## Brand usage
+
+This repository contains official brand assets intended for consistent use across products, documentation, and community materials.
+
+Please keep the following in mind:
+- Do not alter logos, colors, or proportions unless explicitly allowed
+- Prefer original source files when exporting or resizing assets
+- Avoid adding visual effects such as shadows or gradients
+
+If you are unsure whether a specific usage is appropriate, feel free to open an issue or start a discussion.
+
 ### Guides
 
 - [Brand Guide](http://base.org/brand)
